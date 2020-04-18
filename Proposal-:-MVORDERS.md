@@ -1,8 +1,9 @@
 # MV Developers
 ## Revisions History
 
-|Date | Revision | By|
-|18 April 2020 | Initial Documentation, v0.1 |Yusuf Abdulla Shunan|
+| Date | Revision | By |
+------------------------
+| 18 April 2020 | Initial Documentation, v0.1 | Yusuf Abdulla Shunan |
 
 
 # MVOrders
@@ -12,12 +13,12 @@ An unattended order is an unattended customer. Public Order management is a sign
 Order management is the process of using structured methods, practical tools, and optimized processes to manage orders, improve order accuracy, work efficiency, and customer satisfaction. While the core idea of order management is to handle orders efficiently, still different types of industries require different types of the order management system. 
 
 
-|Points of Difference |Now |Proposed
-|Order Picking and Packing |As soon as the order is received, the entire process is handled manually, guided from people in the store/warehouse and made ready for delivery.|Our software can fully or semi automate the ordering process, even locate the nearest store/warehouse/delivery location, saving time and manual efforts.|
-|Selecting Delivery|Before delivering the order, retailers need to assign the set delivery services and/or find the best route of each delivery, the one that is proven to be the cost effective and speed in delivery.|As multiple delivery services and retailers are integrated with the software, anyone can find the current deliveries in action, delivery time, helping to select the delivery quickly. Even help one another in the delivery process.|
-|Documents & Notes |Currently all delivery notes and tracking processes are done manually or independently.|By automating this process, consumes less time in delivery notes and data entry.
-Order Tracking|Currently the delivery cannot be tracked. Either by the retailers or customers.|After delivery of the order, the order can be tracked almost on a real-time basis.|
-|Errors|Currently requires human efforts at a great extent, and so this method is highly prone to errors.|As each and every step can be automated, and computerized, there are very few chances of errors occuring.|
+| Points of Difference | Now | Proposed |
+| Order Picking and Packing | As soon as the order is received, the entire process is handled manually, guided from people in the store/warehouse and made ready for delivery.|Our software can fully or semi automate the ordering process, even locate the nearest store/warehouse/delivery location, saving time and manual efforts. |
+| Selecting Delivery | Before delivering the order, retailers need to assign the set delivery services and/or find the best route of each delivery, the one that is proven to be the cost effective and speed in delivery. | As multiple delivery services and retailers are integrated with the software, anyone can find the current deliveries in action, delivery time, helping to select the delivery quickly. Even help one another in the delivery process. |
+| Documents & Notes | Currently all delivery notes and tracking processes are done manually or independently. | By automating this process, consumes less time in delivery notes and data entry. |
+| Order Tracking | Currently the delivery cannot be tracked. Either by the retailers or customers. | After delivery of the order, the order can be tracked almost on a real-time basis. |
+| Errors | Currently requires human efforts at a great extent, and so this method is highly prone to errors. | As each and every step can be automated, and computerized, there are very few chances of errors occuring. |
 
 Manual handling of the orders is not possible in the longer run. For efficiency we require technology to handle orders at scale. Online order management that streamlines and automates the order processing tasks to create a flawless operational environment. The satisfaction of a customer with a service depends largely upon the ability to handle its order management cycle.  Order management acts as a single point to feed information and other steps that can follow include:
 
