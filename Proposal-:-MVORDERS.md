@@ -13,7 +13,8 @@ An unattended order is an unattended customer. Public Order management is a sign
 Order management is the process of using structured methods, practical tools, and optimized processes to manage orders, improve order accuracy, work efficiency, and customer satisfaction. While the core idea of order management is to handle orders efficiently, still different types of industries require different types of the order management system. 
 
 
-| Points of Difference | Now | Proposed |
+| Points of Difference | Now  | Proposed |
+| -------------------- | ---- | ------------- |
 | Order Picking and Packing | As soon as the order is received, the entire process is handled manually, guided from people in the store/warehouse and made ready for delivery.|Our software can fully or semi automate the ordering process, even locate the nearest store/warehouse/delivery location, saving time and manual efforts. |
 | Selecting Delivery | Before delivering the order, retailers need to assign the set delivery services and/or find the best route of each delivery, the one that is proven to be the cost effective and speed in delivery. | As multiple delivery services and retailers are integrated with the software, anyone can find the current deliveries in action, delivery time, helping to select the delivery quickly. Even help one another in the delivery process. |
 | Documents & Notes | Currently all delivery notes and tracking processes are done manually or independently. | By automating this process, consumes less time in delivery notes and data entry. |
