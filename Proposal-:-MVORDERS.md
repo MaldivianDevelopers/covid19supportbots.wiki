@@ -25,6 +25,9 @@ Scheduling of the order for its execution with the allotment of tasks to qualifi
 The order management cycle will also take care of the returns and after-sales services. The functionalities and tools will assist in all the above phases of the order management cycle.
 
 ## Problems:
+<p align="center">
+  <img width="500" src="https://github.com/MaldivianDevelopers/covid19supportbots/raw/master/docs/images/order-problem-circles.png">
+</p>
 
 ### High Cost of Operations
 
@@ -43,6 +46,10 @@ The damage or lost packages is a financial loss to the retailers. Either they ne
 If the lockdown is to be extended, returns of unsatisfied products will start becoming an issue, specially in a crisis like these we can't be blaming or throwing the losses to one side. Protection of the customers is good business. Hence, it is vital to minimise the returns and the customer be very clear of the order and the policies.
 
 ## Solutions:
+
+<p align="center">
+  <img width="500" src="https://github.com/MaldivianDevelopers/covid19supportbots/raw/master/docs/images/order-steps.png">
+</p>
 
 ### Process Centralization
 
@@ -69,6 +76,10 @@ If required, at a later stage, payment processing can be integrated with multipl
 This element has features to provide various analytical reports regarding the orders and the business performance related to it.
 
 ## Benefits:
+
+<p align="center">
+  <img width="500" src="https://github.com/MaldivianDevelopers/covid19supportbots/raw/master/docs/images/benefits.png">
+</p>
 
 ### Customer Satisfaction:
 
