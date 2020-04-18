@@ -1,11 +1,3 @@
-# MV Developers
-## Revisions History
-
-| Date | Revision | By |
-| ---- |--------- |----|
-| 18 April 2020 | Initial Documentation, v0.1 | Yusuf Abdulla Shunan |
-
-
 # MVOrders
 
 An unattended order is an unattended customer. Public Order management is a significant operational activity for any crisis management. Any glitches in it can lower the ability to meet the bottom line and become a burden. Right from the first inquiry at the Point of Sale (POS) to the package, delivery, and the settlement of bills for products, Order management involves multiple steps that have to be processed for efficient order fulfillment. Order management is required to speed up all phases of order fulfillment and provide a quick solution to customers for order related queries. In a nutshell, Order management is designed to take care of the whole process of order fulfillment.
