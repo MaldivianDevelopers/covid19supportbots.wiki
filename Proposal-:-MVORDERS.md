@@ -2,7 +2,7 @@
 ## Revisions History
 
 | Date | Revision | By |
-------------------------
+| ---- |--------- |----|
 | 18 April 2020 | Initial Documentation, v0.1 | Yusuf Abdulla Shunan |
 
 
